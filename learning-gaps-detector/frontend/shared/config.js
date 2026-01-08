@@ -1,6 +1,6 @@
 // Configuration for the Learning Gaps Detector
 const CONFIG = {
-    API_BASE_URL: 'http://localhost:8000/api',
+    API_BASE_URL: 'http://localhost:8000/api','https://openluck.onrender.com',
     
     // API Endpoints
     ENDPOINTS: {
